@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /kit/get/
+Disallow: /support/ad/
+Sitemap: https://64.larslabs.ch/sitemap.xml
